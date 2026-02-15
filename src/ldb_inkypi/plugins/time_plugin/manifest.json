@@ -1,0 +1,8 @@
+{
+  "name": "Time Plugin",
+  "author": "Luca Bützberger",
+  "version": "1.0.0",
+  "description": "Displays current time on the screen",
+  "icon": "time_icon.png",
+  "dependencies": []
+}
